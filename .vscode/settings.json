@@ -1,0 +1,9 @@
+{
+    "cSpell.words": [
+        "Asyncio",
+        "dataclass",
+        "Flet",
+        "venv"
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:venv"
+}
